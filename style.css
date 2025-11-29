@@ -10,7 +10,7 @@ body{
     box-sizing: border-box;
     padding: 20px;
     width: 1400px;
-    height: 4000px;
+    height: 5000px;
     background-color: white;
     border-radius: 12px;
     margin: 48px auto;
@@ -54,7 +54,7 @@ h1,h2{
     margin-top: 40px;
 }
 
-.Item1{
+.Kinkaku-ji, .Kiyomizu-dera, .Fushimi-Inari{
     color: green;
     font-size: 30px;
 }
