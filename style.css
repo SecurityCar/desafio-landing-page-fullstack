@@ -39,15 +39,15 @@ h1,h2{
     margin-left: 90px;
 }
 
-.Points{
+.List{
     margin-left: 40px;
 }
 
-.Points p{
+.List p{
     margin-left: 0;
 }
 
-.Points img{
+.List img{
     width: 1000px;
     margin: 80px;
     margin-bottom: 20px;
