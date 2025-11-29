@@ -1,8 +1,30 @@
+
+
+body{
+    background-color: antiquewhite;
+}
+
 .pagina{
-    box-sizing: border-box;
-    padding: 24px;
-    width: 2400px;
-    border: solid;
+    background-color: white;
+    width: 1400px;
+    /* border: solid; */
+    border-radius: 12px;
     margin: 48px auto;
 }
 
+main{
+    box-sizing: border-box;
+    padding: 20px;
+    margin: 20px auto;
+}
+
+img{
+    border-radius: 24px;
+    width: 100%;
+
+}
+
+h2{
+    color: rgb(214, 9, 9);
+    font-weight: bold;
+}
