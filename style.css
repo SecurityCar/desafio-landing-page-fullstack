@@ -5,18 +5,17 @@ body{
 }
 
 .pagina{
-    background-color: white;
-    width: 1400px;
-    /* border: solid; */
-    border-radius: 12px;
-    margin: 48px auto;
-}
-
-main{
     box-sizing: border-box;
     padding: 20px;
-    margin: 20px auto;
+    width: 1400px;
+    height: 1200px;
+    border: solid;
+    background-color: white;
+    border-radius: 12px;
+    margin: 48px auto;
+    line-height: 100%;
 }
+
 
 img{
     border-radius: 24px;
@@ -27,4 +26,10 @@ img{
 h2{
     color: rgb(214, 9, 9);
     font-weight: bold;
+}
+
+
+p {
+    font-size: 20px;
+    margin-left: 40px;
 }
