@@ -10,7 +10,7 @@ body{
     box-sizing: border-box;
     padding: 20px;
     width: 1400px;
-    height: 2000px;
+    height: 4000px;
     background-color: white;
     border-radius: 12px;
     margin: 48px auto;
@@ -33,16 +33,37 @@ h1,h2{
     margin-left: 15px;
 }
 
-#highlights h2{
+.highlights h2{
     color: black;
-    margin-top: 50px;
     margin-bottom: 30px;
+    margin-left: 90px;
+}
+
+.Points{
     margin-left: 40px;
 }
+
+.Points p{
+    margin-left: 0;
+}
+
+.Points img{
+    width: 1000px;
+    margin: 80px;
+    margin-bottom: 20px;
+    margin-top: 40px;
+}
+
+.Item1{
+    color: green;
+    font-size: 30px;
+}
+
 
 p {
     font-size: 20px;
     margin-left: 40px;
     margin-right: 40px;
+    margin-bottom: 50px;
     line-height: 200%;
 }
